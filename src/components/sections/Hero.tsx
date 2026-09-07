@@ -126,7 +126,7 @@ export function HeroSection() {
 
                             {/* Profile */}
                             <div className="relative h-72 w-72 overflow-hidden rounded-full border border-slate-700 bg-slate-900 shadow-[0_0_60px_rgba(59,130,246,0.15)] sm:h-80 sm:w-80 lg:h-[360px] lg:w-[360px]">
-                                <img
+                                <Image
                                     src="/pixelpfp.png"
                                     alt="Vedika Bane"
                                     width={360}
