@@ -131,7 +131,8 @@ export function HeroSection() {
                                     alt="Vedika Bane"
                                     width={360}
                                     height={360}
-                                    className="h-full w-full object-cover"
+                                    priority
+                                    className="h-full w-full object-cover rounded-full"
                                 />
                             </div>
                         </div>
