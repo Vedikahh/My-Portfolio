@@ -3,6 +3,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Github, Linkedin, Mail, ArrowRight } from 'lucide-react';
+import Image from 'next/image';
 
 export function HeroSection() {
     return (
@@ -128,6 +129,8 @@ export function HeroSection() {
                                 <img
                                     src="/pixelpfp.png"
                                     alt="Vedika Bane"
+                                    width={360}
+                                    height={360}
                                     className="h-full w-full object-cover"
                                 />
                             </div>

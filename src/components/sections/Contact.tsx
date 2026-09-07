@@ -55,14 +55,12 @@ export function ContactSection() {
                             </span>
 
                             <h2 className="mt-6 text-4xl font-bold text-white sm:text-5xl">
-                                Let's build something together.
+                                Let&apos;s build something together.
                             </h2>
 
                             <p className="mt-5 text-lg leading-8 text-slate-400">
-                                I'm currently looking for internship and full-time opportunities
-                                in Full Stack Development, Backend Engineering, and AI-powered
-                                applications. If you have an opportunity or just want to connect,
-                                I'd love to hear from you.
+                                I&apos;m actively looking for internships and new graduate software engineering opportunities.
+                                I&apos;d love to hear from you.
                             </p>
 
                             {/* CTA Button */}

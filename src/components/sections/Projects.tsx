@@ -54,11 +54,11 @@ export function ProjectsSection() {
                     </span>
 
                     <h2 className="mt-6 text-4xl font-bold text-white sm:text-5xl">
-                        Projects I'm proud of.
+                        Projects I&apos;m proud of.
                     </h2>
 
                     <p className="mt-5 text-lg leading-8 text-slate-400">
-                        A selection of products I've designed and built—from full-stack web
+                        A selection of products I&apos;ve designed and built—from full-stack web
                         applications to AI-powered tools.
                     </p>
                 </motion.div>
